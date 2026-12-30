@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="432" viewBox="0 0 640 432" role="img" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title>report-agent: STOPPED (LATCHED), net operating $16.80</title>
+<rect x=".5" y=".5" width="639" height="431" rx="12" fill="#fff" stroke="#d1d9e0"/>
+<text x="36" y="52" font-size="22" font-weight="700" fill="#1f2328">report-agent</text>
+<rect x="412.2" y="28" width="191.8" height="34" rx="6" fill="#b42318"/>
+<text x="508.1" y="50" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">STOPPED (LATCHED)</text>
+<text x="36" y="88" font-size="14" fill="#59636e">Stopped 2026-12-30 05:19 UTC: manual kill-switch test</text>
+<path d="M36 108H604" stroke="#d1d9e0"/>
+<text x="36" y="138" font-size="16" fill="#3d444d">Sales</text><text x="604" y="138" font-size="16" text-anchor="end" fill="#3d444d">$18.00</text>
+<text x="36" y="166" font-size="16" fill="#3d444d">Refunds</text><text x="604" y="166" font-size="16" text-anchor="end" fill="#3d444d">$0.00</text>
+<text x="36" y="194" font-size="16" fill="#3d444d">Disputes</text><text x="604" y="194" font-size="16" text-anchor="end" fill="#3d444d">$0.00</text>
+<text x="36" y="222" font-size="16" fill="#3d444d">Compute</text><text x="604" y="222" font-size="16" text-anchor="end" fill="#3d444d">-$1.20</text>
+<text x="36" y="250" font-size="16" fill="#3d444d">Overhead (none recorded)</text><text x="604" y="250" font-size="16" text-anchor="end" fill="#3d444d">$0.00</text>
+<path d="M36 268H604" stroke="#d1d9e0"/>
+<text x="36" y="298" font-size="16" font-weight="700" fill="#1f2328">Net operating</text><text x="604" y="298" font-size="16" text-anchor="end" font-weight="700" fill="#1f2328">$16.80</text>
+<text x="36" y="326" font-size="16" fill="#3d444d">Human subsidy (not counted)</text><text x="604" y="326" font-size="16" text-anchor="end" fill="#3d444d">$0.00</text>
+<path d="M36 344H604" stroke="#d1d9e0"/>
+<text x="36" y="374" font-size="16" font-weight="700" fill="#1f2328">Does it pay? Yes. Sales cover every recorded cost.</text>
+<text x="36" y="404" font-size="13" fill="#59636e">Uses recorded amounts only. Not checked against a bank.</text>
+<text x="604" y="404" font-size="13" fill="#59636e" text-anchor="end">burnlatch.kborsystems.com</text>
+</svg>

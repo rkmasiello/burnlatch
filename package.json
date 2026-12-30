@@ -1,0 +1,32 @@
+{
+  "name": "burnlatch",
+  "version": "1.0.0",
+  "description": "A spending limit and kill switch for AI agents. An agent can earn money, but only its owner can raise the limit. CLI and TypeScript library with zero dependencies.",
+  "keywords": ["ai-agents", "spending-limit", "kill-switch", "budget", "guardrails", "llm-cost", "ai-safety", "audit-log", "cli"],
+  "homepage": "https://burnlatch.kborsystems.com",
+  "repository": { "type": "git", "url": "git+https://github.com/rkmasiello/burnlatch.git" },
+  "bugs": "https://github.com/rkmasiello/burnlatch/issues",
+  "license": "MIT",
+  "author": "KBOR Systems LLC (https://kborsystems.com)",
+  "type": "module",
+  "sideEffects": false,
+  "bin": { "burnlatch": "bin/burnlatch" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./owner": { "types": "./dist/owner.d.ts", "default": "./dist/owner.js" },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["bin", "dist"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc",
+    "pretest": "npm run build && tsc -p test",
+    "test": "node --test test/*.test.ts",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
